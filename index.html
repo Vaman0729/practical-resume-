@@ -1,42 +1,122 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Resume</title>
+    <title>My Resume</title>
     <style>
         body {
-            font-family: Arial;
-            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            margin: 0;
+            padding: 0;
         }
-        .resume {
-            width: 50%;
-            margin: auto;
-            background: white;
-            padding: 15px;
-            border: 2px solid black;
+
+        .container {
+            width: 60%;
+            margin: 30px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
         }
+
         h1 {
-            text-align: center;
-            color: darkblue;
-            text-shadow: 2px 2px gray;
+            text-arial: center;
+            color: #2c3e50;
+            text-shadow: 2px 2px 4px #aaa;
         }
+
         h2 {
-            color: green;
-            border-bottom: 1px solid black;
+            color: #2980b9;
+            border-bottom: 2px solid #2980b9;
+            padding-bottom: 5px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .info {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .info span {
+            display: block;
+            font-weight: bold;
+            color: #555;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .box {
+            border: 2px solid #ddd;
+            padding: 10px;
+            border-radius: 8px;
+            background-color: #f9f9f9;
         }
     </style>
 </head>
 <body>
 
-<div class="resume">
+<div class="container">
+
     <h1>My Resume</h1>
-    <p><b>Name:</b> Pranav Parab</p>
-    <p><b>Email:</b> pranav@example.com</p>
 
-    <h2>Education</h2>
-    <p>Diploma in Engineering</p>
+    <div class="info">
+        <span>Name: vaman Parab</span>
+        <span>Email: vamanparabXX@gmail.com</span>
+        <span>Phone: 9876543210</span>
+    </div>
 
-    <h2>Skills</h2>
-    <p>HTML, CSS, Arduino</p>
+    <div class="section box">
+        <h2>Career Objective</h2>
+        <p>To obtain a challenging position where I can use my skills and grow professionally.</p>
+    </div>
+
+    <div class="section box">
+        <h2>Education</h2>
+        <ul>
+            <li>BE:EXTC-Terna engineering collage nerul</li>
+            <li>SSC - nabar  school</li>
+        </ul>
+    </div>
+
+    <div class="section box">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Arduino Programming</li>
+            <li>Problem Solving</li>
+        </ul>
+    </div>
+
+    <div class="section box">
+        <h2>Projects</h2>
+        <ul>
+            <li>Digital dice</li>
+        </ul>
+    </div>
+
+    <div class="section box">
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Reading</li>
+            <li>Gaming</li>
+            <li>Travelling</li>
+        </ul>
+    </div>
+
 </div>
 
 </body>
